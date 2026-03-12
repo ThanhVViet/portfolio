@@ -18,7 +18,7 @@ function Projects() {
         />
         <ProjectCard
           src={freshBurger}
-          link="h https://github.com/orgs/PBL6-Medibooker/repositories"
+          link="https://github.com/orgs/PBL6-Medibooker/repositories"
           h3="MediBooker"
           p="Booking Website"
         />
